@@ -1,6 +1,6 @@
 Welcome to the v1 wiki!
 
-### Wish List
+### Key Version Functions
 1. Interface - Sensor "Switch" detects absence of prop
 2. Playback - Recorded Audio and Video Plays/Pauses based on Switch
 
